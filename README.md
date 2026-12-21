@@ -1,6 +1,6 @@
 <!-- Animated Waving Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:0F172A,100:0284C7&height=210&section=header&text=Karl%20Wystan%20Cabalonga&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=Full-Stack%20Mobile%20%26%20Web%20Developer%20%C2%B7%20AI%20%26%20Cloud%20Backend%20%C2%B7%20Networking%20%26%20Systems&descAlignY=58&descSize=15&animation=twinkling" width="100%" alt="Karl Wystan Cabalonga Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:0F172A,100:0284C7&height=210&section=header&text=Karl%20Wystan%20Cabalonga&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=Full-Stack%20Mobile%20and%20Web%20Developer%20%7C%20AI%20and%20Cloud%20Backend%20%7C%20Systems&descAlignY=58&descSize=15&animation=twinkling" width="100%" alt="Karl Wystan Cabalonga Banner" />
 </div>
 
 <!-- Animated Typing Tagline -->
